@@ -1,6 +1,22 @@
 # Guía de Git
 
-Apuntes básicos para aprender Git y GitHub.
+Guía básica para entender y usar Git y GitHub en proyectos de desarrollo.
+
+## Contenido actual
+
+- Comandos básicos de Git
+- Flujo de trabajo
+- Explicaciones simples
+
+## Cómo usar
+
+Leer los comandos y practicar en proyectos reales usando la terminal.
+
+## Próximos pasos
+
+- Agregar ejemplos prácticos
+- Incluir comandos de GitHub
+- Practicar con repositorios remotos
 
 ## Comandos básicos
 
